@@ -1,10 +1,23 @@
-First, my normaliser works on every pixel, doing this:
-1. Sum up all RGB values
+# This is where i explain every feature of this app
+## My normalizer works on every pixel, doing this:
+1. Sum up all RGB values of pixel
 2. Divide R, G and B values by their sum and multiply by 255 to restore their values<br>
-_I don't even know if this is right thing to do_<br>
+> _I don't even know if this is right thing to do_<br>
 ***
-Second, grayscaler works by:
-1. Sum up all RGB values
+## Grayscaler works by:
+1. Sum up all RGB values of pixel
 2. Divides sum by 3<br>
-Easy as that!<br>
-Third
+> Easy as that!<br>
+***
+## RGB shifer works by:
+1. Reading RGB values from pixel
+2. Adding user inputted values to every channel (and fixing 255 overflow if it happens)
+> Easy, easy now
+***
+## Calculating brightness is easiest by far:
+1. Read RGB values of pixel
+2. Add them together and divide by 3
+3. Save them
+4. Repeat for every pixel
+4. Send user array of saved values divided by array's size
+> Requires a bit of memory, but works just fine!
