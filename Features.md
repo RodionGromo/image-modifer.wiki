@@ -1,0 +1,5 @@
+## This app can:<br>
+1. Normalise images
+2. Grayscale them
+3. Shift theirs RGB values
+4. Calculate average brightness of image
