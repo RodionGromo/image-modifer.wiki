@@ -1,5 +1,5 @@
 # This is where I explain what my app can do
-## This app can:<br>
+## This app can
 1. Normalise images
 2. Grayscale them
 3. Shift theirs RGB values
