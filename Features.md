@@ -1,3 +1,4 @@
+# This is where I explain what my app can do
 ## This app can:<br>
 1. Normalise images
 2. Grayscale them
