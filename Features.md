@@ -4,3 +4,4 @@ This app can:<br>
 2. Grayscale them
 3. Shift theirs RGB values
 4. Calculate average brightness of image
+5. Remove (a small amount of) metadata from your pictures (not sure but maybe it works)
