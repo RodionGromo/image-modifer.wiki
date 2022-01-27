@@ -30,3 +30,9 @@ Calculating brightness is easiest by far:<br>
 4. Repeat for every pixel
 4. Send user array of saved values divided by array's size
 > Requires a bit of memory, but works just fine!
+***
+### Removing metadata
+I don't want to get too technical so I did the easiest thing I could:<br>
+1. Open file
+2. Save as new
+> ...no comments
