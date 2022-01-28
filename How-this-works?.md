@@ -1,8 +1,7 @@
 # This is where i explain every feature of this app
 ## About app
 This app was written on Python, with some additional libraries, such as Pillow and tkinter<br>
-I spent about 4-6 hours on this, so don't @ me for bugs, just report them to [Issues](https://github.com/RodionGromo/image-modifer/issues) tab<br>
-And _actually_ I didn't know **anything** about Pillow and tkinter before starting this project, so I think this is a good one?
+If there is some issues, report them to [Issues](https://github.com/RodionGromo/image-modifer/issues) tab<br>
 ## About image modifiers
 ### My normalizer
 My normalizer works on every pixel, doing this:<br>
